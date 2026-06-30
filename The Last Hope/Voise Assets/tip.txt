@@ -1,0 +1,8 @@
+completed task:
+
+1- zombie voise asset
+2- boss voise asset
+3- player voise asset
+4- gun,ammo,medkit voise asset
+5- background voise asset
+6- Main menu voise asset

@@ -1,0 +1,103 @@
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Game Name: 
+|    
+ \
+  \
+   \___> The Last Hope.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+GameAtmosphere:
+|
+ \
+  \
+   \___> 2'D Dark Ww2 Atmoshpare!
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Made By: 
+|
+ \
+  \
+   \___> Diyar
+       \___> Nawzad
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+About Story:
+
+...The world died in a single night,
+No one knows where the virus came from. Some believed it was a failed experiment. Others called it a punishment. Within days, cities fell into silence. Streets became graveyards, and the infected turned into relentless monsters driven only by hunger,
+Years have passed,
+The sky is forever covered by black clouds. The sun is nothing more than a forgotten memory. Nature has withered, and the only sounds left are the distant cries of the undead,
+You are the last known survivor,
+With no family, no friends, and no safe place left to call home, your only reason to keep moving is a single rumor,
+Deep within the heart of the ruined world lies **The Origin**—a colossal creature known only as **The King of the Infected**. It was the first host of the virus, the source from which every nightmare was born,
+The virus lives inside its body like a beating heart.
+Destroying the creature alone will not be enough. After defeating the King, you must enter its core and eliminate the living virus before it spreads once again, 
+If you succeed, the infection will finally disappear. The undead will fall, the darkness will fade, and the world will begin to heal. Grass will grow once more, the skies will clear, and humanity may have a chance to rebuild,
+If you fail...
+
+The last light of humanity will disappear forever!
+
+Your journey begins now...# **The Last Light**
+
+The world died in a single night.
+
+No one knows where the virus came from. Some believed it was a failed experiment. Others called it a punishment. Within days, cities fell into silence. Streets became graveyards, and the infected turned into relentless monsters driven only by hunger.
+
+Years have passed.
+
+The sky is forever covered by black clouds. The sun is nothing more than a forgotten memory. Nature has withered, and the only sounds left are the distant cries of the undead.
+
+You are the last known survivor.
+
+With no family, no friends, and no safe place left to call home, your only reason to keep moving is a single rumor.
+
+Deep within the heart of the ruined world lies **The Origin**—a colossal creature known only as **The King of the Infected**. It was the first host of the virus, the source from which every nightmare was born.
+
+The virus lives inside its body like a beating heart.
+
+Destroying the creature alone will not be enough. After defeating the King, you must enter its core and eliminate the living virus before it spreads once again.
+
+If you succeed, the infection will finally disappear. The undead will fall, the darkness will fade, and the world will begin to heal. Grass will grow once more, the skies will clear, and humanity may have a chance to rebuild.
+
+If you fail...
+
+The last light of humanity will disappear forever.
+
+Your journey begins now.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+GAME Assets:
+
+
+   |>Guns
+   |
+    \___>Pistol (Clock).
+        \___>Sniper Riffle (Kar-98).
+            \___>Shotgun.
+   
+   |>Ammo
+   |
+    \___>Pistol Ammo
+        \___>Sniper Ammo
+            \___>Shotgun Ammo
+
+   |>Health
+   |
+    \____> Medkit
+
+   |>Main Character
+   |
+    \___> ???
+   
+   |>Mercent
+   |
+    \____>Mercent
+
+   |>Zombies
+   |
+   \___>Lazy-Zombie
+       \___>Hungry-Zombie
+           \___>Wench-Zombie
+               \___>Wolf
+   |>Boss
+   |
+    \___>Titan
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Game Sounds:
